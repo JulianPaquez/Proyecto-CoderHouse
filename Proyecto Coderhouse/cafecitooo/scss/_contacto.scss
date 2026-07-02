@@ -1,0 +1,33 @@
+@use 'variables' as *;
+
+.custom-form {
+    .form-label {
+        font-weight: 500;
+        color: $color-primary;
+    }
+
+    .form-control {
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        padding: 12px;
+        background-color: $color-white;
+        transition: $transition-base;
+
+        &:focus {
+            border-color: $color-secondary;
+            box-shadow: 0 0 0 0.2rem rgba(192, 98, 42, 0.25);
+            outline: 0;
+        }
+    }
+}
+
+.info-contacto i {
+    color: $color-secondary;
+    margin-right: 10px;
+}
+
+.mapa-container {
+    border-radius: $border-radius;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}

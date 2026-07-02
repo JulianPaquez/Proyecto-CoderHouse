@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Cafecitooo!! - La mejor cafetería porteña para disfrutar de un buen momento."
+    />
+    <meta
+      name="keywords"
+      content="cafeteria, cafe, buenos aires, porteña, medialunas, cortado"
+    />
+    <meta name="author" content="Julián" />
+    <meta property="og:title" content="Cafecitooo!!" />
+    <meta
+      property="og:description"
+      content="Tu café de siempre, con la mejor onda."
+    />
+    <meta property="og:image" content="https://placehold.co/1200x630" />
+    <meta property="og:url" content="https://cafecitooo.com" />
+    <title>Cafecitooo!! | Inicio</title>
+    <link rel="icon" type="image/jpg" href="./img/logo.jpg" />
+    <!-- El proyecto será subido a GitHub y deployado en Vercel/Netlify -->
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="./index.html">
+            <img src="./img/logo.jpg" alt="Cafecitooo!!" height="60" />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="./index.html"
+                  >Inicio</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./pages/menu.html">Menú</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./pages/nosotros.html">Nosotros</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./pages/galeria.html">Galería</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./pages/contacto.html">Contacto</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- MAIN CONTENT -->
+    <main>
+      <!-- HERO -->
+      <section class="hero fade-in">
+        <div class="hero-overlay"></div>
+        <div class="container text-center hero-content">
+          <h1 class="display-3 font-playfair text-white">
+            ¿Querés un cafecito?
+          </h1>
+          <p class="lead text-white mb-4">
+            Vení a sentarte, ponete cómodo y disfrutá del mejor café porteño.
+          </p>
+          <a href="./pages/menu.html" class="btn btn-primary btn-lg custom-btn"
+            >Ver Menú</a
+          >
+        </div>
+      </section>
+      <!-- DESTACADOS -->
+      <section class="destacados py-5 fade-in">
+        <div class="container">
+          <h2 class="text-center font-playfair mb-5">Nuestros Favoritos</h2>
+          <div class="row g-4">
+            <article class="col-md-4">
+              <div class="card custom-card h-100">
+                <img
+                  src="./img/CafeCortado.jpg"
+                  class="card-img-top"
+                  alt="Café cortado clásico porteño"
+                />
+                <div class="card-body text-center">
+                  <h3 class="card-title h4 font-playfair">Cortadito Clásico</h3>
+                  <p class="card-text">
+                    La medida justa para arrancar la mañana o cortar la tarde.
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-4">
+              <div class="card custom-card h-100">
+                <img
+                  src="./img/Medialunas.jpg"
+                  class="card-img-top"
+                  alt="Medialunas de manteca"
+                />
+                <div class="card-body text-center">
+                  <h3 class="card-title h4 font-playfair">
+                    Medialunas de Manteca
+                  </h3>
+                  <p class="card-text">
+                    Recién salidas del horno, dulces, suaves e irresistibles.
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-4">
+              <div class="card custom-card h-100">
+                <img
+                  src="./img/Tostado.jpg"
+                  class="card-img-top"
+                  alt="Tostado de jamón y queso"
+                />
+                <div class="card-body text-center">
+                  <h3 class="card-title h4 font-playfair">Tostado de Miga</h3>
+                  <p class="card-text">
+                    Jamón y queso en pan de miga. Un viaje de ida.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- BANNER FRASE -->
+      <section class="frase-banner py-5 fade-in text-center">
+        <div class="container">
+          <h2 class="font-playfair fst-italic">
+            "Acá el tiempo se pausa, y la charla fluye."
+          </h2>
+        </div>
+      </section>
+    </main>
+    <!-- FOOTER -->
+    <footer class="py-4 mt-5">
+      <div class="container text-center">
+        <h3 class="font-playfair mb-3">Cafecitooo!!</h3>
+        <div class="mb-3 social-links">
+          <a href="#" class="me-3" aria-label="Instagram"
+            ><i class="bi bi-instagram fs-4"></i
+          ></a>
+          <a href="#" class="me-3" aria-label="Facebook"
+            ><i class="bi bi-facebook fs-4"></i
+          ></a>
+          <a href="#" aria-label="Twitter"
+            ><i class="bi bi-twitter-x fs-4"></i
+          ></a>
+        </div>
+        <div class="footer-links mb-3">
+          <a href="./pages/menu.html" class="text-decoration-none me-3">Menú</a>
+          <a href="./pages/contacto.html" class="text-decoration-none"
+            >Contacto</a
+          >
+        </div>
+        <p class="mb-0 small">
+          &copy; 2026 Cafecitooo!!. Todos los derechos reservados.
+        </p>
+      </div>
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

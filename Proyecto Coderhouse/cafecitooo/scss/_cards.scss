@@ -1,0 +1,16 @@
+@use 'variables' as *;
+@use 'extend';
+
+.custom-card {
+    @extend %card-base;
+
+    .card-title {
+        color: $color-primary;
+    }
+}
+
+.precio {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: $color-secondary;
+}

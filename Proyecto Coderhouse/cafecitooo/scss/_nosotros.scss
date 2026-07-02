@@ -1,0 +1,16 @@
+@use 'variables' as *;
+
+.valor-icon {
+    font-size: 3rem;
+    color: $color-secondary;
+    margin-bottom: 1rem;
+}
+
+.equipo-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    border: 4px solid $color-accent;
+}

@@ -1,0 +1,24 @@
+@use 'variables' as *;
+
+body {
+    background-color: $color-background;
+    color: $color-text;
+    font-family: $font-body;
+    padding-top: 76px; /* Espacio para la navbar fija */
+}
+
+/* Clases tipográficas utilitarias */
+.font-playfair {
+    font-family: $font-title;
+}
+
+.frase-banner {
+    background-color: $color-accent;
+    color: $color-primary;
+    
+    @media (max-width: 767.98px) {
+        h2 {
+            font-size: 1.5rem;
+        }
+    }
+}
